@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>FENIX AI</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-icon">✦</div><div><b>FENIX AI</b><small>Tu asistente inteligente</small></div></div>
+      <button class="new-chat" id="newChat">＋ Nuevo chat</button>
+      <div class="side-label">HERRAMIENTAS</div>
+      <button class="tool active" data-mode="chat">◉ <span>Chat inteligente</span></button>
+      <button class="tool" data-mode="roblox">⌘ <span>Ayuda con Roblox</span></button>
+      <div class="side-note">FENIX AI puede cometer errores. Comprueba la información importante.</div>
+      <div class="profile"><div class="avatar">F</div><div><b>FENIX AI</b><small>Versión inicial</small></div></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+        <div><b id="modeTitle">Chat inteligente</b><small> • Amigable, creativa y honesta</small></div>
+        <span class="status"><i></i> En línea</span>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="welcome-mark">✦</div>
+          <h1>Hola, soy <span>FENIX AI</span></h1>
+          <p>¿Qué vamos a crear hoy?</p>
+          <div class="suggestions">
+            <button data-prompt="Ayúdame a crear un sistema de mascotas en Roblox Studio.">🎮 Crear un script de Roblox</button>
+            <button data-prompt="Dame ideas para una miniatura llamativa de Roblox.">💡 Ideas para mi juego</button>
+            <button data-prompt="Crea una imagen de un dragón azul fantástico en una isla flotante.">🎨 Crear una imagen</button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+        <div class="typing hidden" id="typing"><span></span><span></span><span></span> FENIX está pensando...</div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" maxlength="12000" placeholder="Pregúntale algo a FENIX AI..." required></textarea>
+          <div class="composer-bottom">
+            <span class="hint">Puedes pedir respuestas, scripts o imágenes.</span>
+            <button class="send" id="sendBtn" type="submit" aria-label="Enviar">↑</button>
+          </div>
+        </form>
+        <p class="disclaimer">Las imágenes y respuestas pueden tener límites y costes según el servicio conectado.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
